@@ -3,6 +3,7 @@ class Aluno:
         self.nome = nome
         self.idade = idade
         self.notas = []
+    
 
     def adicionar_nota(self, nota):
         # self.notas é uma lista, então usamos o método append para adicionar um item (no caso, uma nota)

@@ -66,6 +66,7 @@ class Aluno(Pessoa):  # herda de Pessoa
     def estudar(self):
         print(f"{self.nome} está estudando.")
 
+
 class Professor(Pessoa):  # herda de Pessoa
     def ensinar(self):
         print(f"{self.nome} está ensinando.")

@@ -2,13 +2,15 @@ class Pessoa:
     def __init__(self, nome, idade):
         self.nome = nome
         self.idade = idade
+        self.notas = []
 
     def apresentar(self):
         return f"Olá, meu nome é {self.nome} e tenho {self.idade} anos."
 
     def envelhecer(self, anos):
         self.idade += anos
-        return f"{self.nome} agora tem {self.idade} anos."
+        # return f"{self.nome} agora tem {self.idade} anos."
+        return self.apresentar()
 
 # Como usar?
 pessoa1 = Pessoa("João", 30) 

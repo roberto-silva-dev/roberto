@@ -10,7 +10,7 @@ Crie um arquivo `index.html` com a estrutura mínima de um documento HTML.
 
 ## Exercício 2: Títulos e parágrafos
 No corpo do documento:
-- Crie um título principal (`<h1>`) escrito "Meu Primeiro Site".
+- Crie um título principal (`<h1>`) escrito "Meu Site".
 - Crie dois parágrafos (`<p>`) com qualquer texto.
 
 ---
@@ -62,7 +62,7 @@ No mesmo arquivo `index.html`, dentro da tag `<head>`, adicione um `<style>` e d
 
 ## Exercício 2
 ```html
-<h1>Meu Primeiro Site</h1>
+<h1>Meu Site</h1>
 <p>Este é o primeiro parágrafo.</p>
 <p>Este é o segundo parágrafo.</p>
 ```

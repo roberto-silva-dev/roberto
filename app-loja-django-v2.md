@@ -103,7 +103,7 @@ def lista_produtos(request):
     produtos = Produto.objects.all().order_by('-criado_em')
 
     if busca:
-        produtos = produtos.filter(nome__icontains=busca)
+        produtos = produtos.filter(nome__startswith=busca)
     if preco_minimo:
         produtos = produtos.filter(preco__gte=preco_minimo)
 
